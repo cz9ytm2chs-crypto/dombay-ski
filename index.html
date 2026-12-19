@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Домбай — горнолыжный курорт</title>
+<meta name="description" content="Горнолыжный курорт Домбай: трассы, подъёмники, цены на ски-пасс сезона 2026/27 и как добраться.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff}
+a{color:#12302a}a:hover{color:#e8470f}
+a:focus-visible,button:focus-visible{outline:3px solid #ff5a1f;outline-offset:3px}
+@keyframes snow{from{background-position:0 0,0 0}to{background-position:80px 700px,-50px 420px}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07) translateY(1.5%)}}
+@keyframes drift{from{transform:translateX(-30%)}to{transform:translateX(40%)}}
+.snow{animation:snow 16s linear infinite}
+.kb{transform-origin:62% 40%;animation:kb 28s ease-in-out infinite alternate}
+.cloud{animation:drift 40s ease-in-out infinite alternate}
+@supports (animation-timeline: view()){
+.fly{animation:fly linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
+.rise{animation:rise linear both;animation-timeline:view();animation-range:exit 0% exit 70%}
+.wipe{animation:wipe linear both;animation-timeline:view();animation-range:entry 10% cover 35%}
+.grow{transform-origin:left;animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+.step{animation:step linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.step2{animation-range:entry 10% cover 48%}.step3{animation-range:entry 20% cover 56%}
+}
+@keyframes fly{to{transform:scale(1.35) translateY(8%);filter:brightness(.55)}}
+@keyframes rise{to{transform:translateY(-120px);opacity:0}}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0);transform:translateY(40px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes step{from{transform:translateY(140px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}@media (max-width:760px){.hero-copy{padding-top:40px!important}.navlinks{display:none!important}}
+
+#filters button{font:800 16px Manrope,sans-serif;min-height:44px;padding:10px 20px;border-radius:999px;cursor:pointer;border:2px solid #12302a;background:#fff;color:#12302a}
+#filters button[aria-pressed=true]{background:#12302a;color:#fff}
+.row{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid #d5e6ec}
+.row .dot{width:18px;height:18px;border-radius:50%}
+.row .nm{font-weight:800;font-size:19px}
+.row .bg{margin-top:8px;height:6px;background:#e6f3f9;border-radius:3px}
+.row .bar{height:6px;border-radius:3px}
+.row .len{font-family:Unbounded,sans-serif;font-weight:500;font-size:16px;white-space:nowrap;text-align:end}
+.pass{padding:28px;border-radius:20px;display:flex;flex-direction:column;background:#e6f3f9;color:#12302a}
+.pass.hot{background:#ff5a1f;color:#fff}
+.buy{margin-top:24px;align-self:flex-start;text-decoration:none;font-weight:800;padding:12px 24px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;background:#12302a;color:#fff!important}
+.pass.hot .buy{background:#fff;color:#12302a!important}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: Manrope, system-ui, sans-serif; color: #12302a; background: #ffffff; font-size: 17px; line-height: 1.55">
+
+<section id="top" style="position: relative; height: clamp(680px, 100vh, 920px); overflow: hidden; background: #3b6fb8; color: #ffffff">
+<div class="fly" aria-hidden="true" style="position: absolute; inset: 0">
+<div class="kb" style="position: absolute; inset: 0">
+<img src="mountain.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+<div class="cloud" style="position: absolute; left: 30%; top: 26%; width: 46%; height: 18%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,255,255,.55), rgba(255,255,255,0))"></div>
+</div>
+</div>
+<div class="snow" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle, #ffffff 2px, transparent 2.6px), radial-gradient(circle, rgba(255,255,255,.8) 1.1px, transparent 1.7px); background-size: 140px 140px, 70px 70px"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0 auto 0 0; width: 62%; background: linear-gradient(90deg, rgba(10,32,58,.55), rgba(10,32,58,0))"></div>
+<header style="position: relative; z-index: 3">
+<nav aria-label="Основное меню" style="max-width: 1240px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; gap: 32px; flex-wrap: wrap">
+<a href="#top" style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 22px; text-decoration: none; color: #ffffff; letter-spacing: -0.02em">Домбай</a>
+<div class="navlinks" style="display: flex; gap: 28px; flex: 1; font-weight: 600; font-size: 16px">
+<a href="#trails" style="text-decoration: none; color: #ffffff">Трассы</a>
+<a href="#lifts" style="text-decoration: none; color: #ffffff">Подъёмники</a>
+<a href="#pass" style="text-decoration: none; color: #ffffff">Ски-пасс</a>
+<a href="#route" style="text-decoration: none; color: #ffffff">Как добраться</a>
+</div>
+<a href="#pass" style="background: #ff5a1f; color: #ffffff; text-decoration: none; font-weight: 800; padding: 12px 22px; border-radius: 999px; font-size: 16px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Купить ски-пасс</a>
+</nav>
+</header>
+<div class="hero-copy rise" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 72px 24px 0; box-sizing: border-box">
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(64px, 10vw, 150px); line-height: 0.95; letter-spacing: -0.04em; color: #ffffff; text-shadow: 0 2px 30px rgba(10,32,58,.35)">Домбай</h1>
+<p style="margin: 22px 0 0; max-width: 28ch; font-size: clamp(18px, 1.6vw, 22px); font-weight: 600; line-height: 1.4">Полтора километра перепада — от сосен у посёлка до снежной верхней станции на 3168 метрах.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px">
+<a href="#pass" style="background: #ff5a1f; color: #ffffff; text-decoration: none; font-weight: 800; padding: 14px 26px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Выбрать ски-пасс</a>
+<a href="#trails" style="background: #ffffff; color: #12302a; text-decoration: none; font-weight: 800; padding: 14px 26px; border-radius: 999px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Смотреть трассы</a>
+</div>
+</div>
+<p style="position: absolute; right: 16px; bottom: 10px; margin: 0; font-size: 13px; color: #12302a; opacity: .7">Иллюстрация: компьютерная модель горы</p>
+</section>
+
+<section style="background: #12302a; color: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 40px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 28px">
+<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 44px; line-height: 1">18 км</div><div style="margin-top: 8px; color: #bfe3f0">трасс на склонах Мусса-Ачитары</div></div>
+<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 44px; line-height: 1">3168 м</div><div style="margin-top: 8px; color: #bfe3f0">самая высокая точка катания</div></div>
+<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 44px; line-height: 1">до 2 м</div><div style="margin-top: 8px; color: #bfe3f0">снега — сезон длится до конца апреля</div></div>
+<div><div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 44px; line-height: 1; color: #ff7a45">4046 м</div><div style="margin-top: 8px; color: #bfe3f0">Домбай-Ульген над долиной</div></div>
+</div>
+</section>
+
+<section id="trails" style="background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: start">
+<div>
+<h2 class="wipe" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -0.02em">Пологие — наверху, крутые — к лесу</h2>
+<p style="margin: 20px 0 0; max-width: 42ch">На Домбае всё наоборот: спокойные синие спуски начинаются у верхних станций, а красные уходят вниз, через пояс сосен. Новичкам — зелёные склоны у посёлка.</p>
+<div id="filters" role="group" aria-label="Сложность" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 32px">
+<button type="button" data-lvl="all" aria-pressed="true">Все трассы</button>
+<button type="button" data-lvl="blue" aria-pressed="false">Синие</button>
+<button type="button" data-lvl="red" aria-pressed="false">Красные</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column">
+<div id="trail-list"></div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #4a6660">Длины красных трасс уточняйте на схеме склона у касс.</p>
+</div>
+</div>
+</section>
+
+<section id="lifts" style="background: #cfe9f5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<h2 class="wipe" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -0.02em; max-width: 18ch">Три очереди — и вы на вершине</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 48px; align-items: end">
+<div class="step" style="background: #ffffff; padding: 28px; border-radius: 20px; min-height: 220px; box-sizing: border-box">
+<div style="font-weight: 800; color: #e8470f">Шаг 1</div>
+<h3 style="margin: 10px 0 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">Домбай-1</h3>
+<p style="margin: 12px 0 0">Восьмиместная гондола с карманами для лыж. Почти 2 км подъёма за 6 минут, в тепле.</p>
+</div>
+<div class="step step2" style="background: #ffffff; padding: 28px; border-radius: 20px; min-height: 280px; box-sizing: border-box">
+<div style="font-weight: 800; color: #e8470f">Шаг 2</div>
+<h3 style="margin: 10px 0 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">Домбай-2</h3>
+<p style="margin: 12px 0 0">Шестиместная кресельная дорога выше пояса леса, к началу красных трасс.</p>
+</div>
+<div class="step step3" style="background: #12302a; color: #ffffff; padding: 28px; border-radius: 20px; min-height: 340px; box-sizing: border-box">
+<div style="font-weight: 800; color: #ff7a45">Шаг 3</div>
+<h3 style="margin: 10px 0 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">Домбай-3</h3>
+<p style="margin: 12px 0 0">Четырёхместная кресельная дорога к верхней точке катания — 3168 метров.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pass" style="background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<h2 class="wipe" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -0.02em">Ски-пасс</h2>
+<p style="margin: 16px 0 0; max-width: 56ch">Ски-пасс нового комплекса: гондола Домбай-1 и кресельные Домбай-2 и Домбай-3. Цены сезона 2026/27 для обычных дней, к каждой карте добавляется экосбор 200 ₽.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 40px">
+<div class="pass">
+<div style="font-weight: 800; font-size: 18px">1 день</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; margin-top: 18px">3 700 ₽</div>
+<div style="margin-top: 4px; font-size: 15px; font-weight: 600">детский — 2 250 ₽</div>
+<div style="margin-top: 6px; font-size: 15px">Действует в день покупки</div>
+<a href="https://dombai-kd.ru" class="buy" target="_blank" rel="noopener">Купить на сайте курорта</a>
+</div>
+<div class="pass hot">
+<div style="font-weight: 800; font-size: 18px">3 дня</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; margin-top: 18px">10 700 ₽</div>
+<div style="margin-top: 4px; font-size: 15px; font-weight: 600">детский — 6 500 ₽</div>
+<div style="margin-top: 6px; font-size: 15px">3 567 ₽ за день</div>
+<a href="https://dombai-kd.ru" class="buy" target="_blank" rel="noopener">Купить на сайте курорта</a>
+</div>
+<div class="pass">
+<div style="font-weight: 800; font-size: 18px">5 дней</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 34px; margin-top: 18px">17 500 ₽</div>
+<div style="margin-top: 4px; font-size: 15px; font-weight: 600">детский — 10 600 ₽</div>
+<div style="margin-top: 6px; font-size: 15px">3 500 ₽ за день, самый длинный пасс</div>
+<a href="https://dombai-kd.ru" class="buy" target="_blank" rel="noopener">Купить на сайте курорта</a>
+</div>
+
+</div>
+<p style="margin: 24px 0 0; max-width: 70ch; font-size: 15px; color: #3d5a54">В праздники, с 26 декабря по 11 января, день стоит 4 200 ₽. Детский тариф — для детей от 3 до 10 лет. Старые кресельные подъёмники продают билеты отдельно, единого ски-пасса на Домбае нет. Перед поездкой сверяйте цены в кассах на нижней станции.</p>
+</div>
+</section>
+
+<section id="route" style="background: #12302a; color: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<h2 class="wipe" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 50px); line-height: 1.05; letter-spacing: -0.02em">Как добраться</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; margin-top: 48px">
+<div style="border-top: 3px solid #ff5a1f; padding-top: 20px"><div style="font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700">Минеральные Воды</div><p style="margin: 10px 0 0; color: #bfe3f0">Ближайший аэропорт. Дальше около 200 км трансфером или автобусом.</p></div>
+<div style="border-top: 3px solid #ff5a1f; padding-top: 20px"><div style="font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700">Невинномысская</div><p style="margin: 10px 0 0; color: #bfe3f0">Поезд из Москвы идёт около суток, оттуда — по дороге в горы.</p></div>
+<div style="border-top: 3px solid #ff5a1f; padding-top: 20px"><div style="font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700">Теберда — 22 км</div><p style="margin: 10px 0 0; color: #bfe3f0">Последний отрезок по Тебердинскому ущелью, мимо заповедника.</p></div>
+</div>
+</div>
+<footer style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 48px; display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid #2c4a43; font-size: 15px; color: #bfe3f0">
+<span style="font-family: Unbounded, sans-serif; font-weight: 900; color: #ffffff">Домбай</span>
+<span>Карачаево-Черкесия, посёлок Домбай, телефон: [ТЕЛЕФОН]</span>
+</footer>
+</section>
+
+</div>
+<script>
+{
+const col={blue:'#1f6fd1',red:'#d92b2b'};
+const all=[['Домбайская поляна',3.7,'blue'],['Лесная',3.1,'blue'],['Сулахат',2.3,'blue'],['Мусса-Ачитара',0,'red'],['Старый Домбай',0,'red'],['Домбай 2',0,'red'],['Солнечная',0,'red']];
+const list=document.getElementById('trail-list');
+function draw(lvl){
+  list.innerHTML=all.filter(t=>lvl==='all'||t[2]===lvl).map(([n,km,c])=>`<div class="row"><span class="dot" aria-hidden="true" style="background:${col[c]}"></span><div><div class="nm">${n}</div><div class="bg"><div class="bar grow" style="background:${col[c]};width:${km/3.7*100}%"></div></div></div><div class="len">${km?String(km).replace('.',',')+' км':'красная'}</div></div>`).join('');
+  document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lvl===lvl));
+}
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)draw(b.dataset.lvl)});
+draw('all');
+}
+</script>
+</body>
+</html>
